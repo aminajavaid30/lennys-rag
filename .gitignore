@@ -1,0 +1,14 @@
+.env
+*.md
+!README.md
+!SUPABASE_SETUP.md
+!ARCHITECTURE.md
+
+# Ignore Python cache files
+__pycache__/
+
+# Ignore src/cache directory
+src/cache/
+
+# Ignore response cache files
+src/backend/response_cache/

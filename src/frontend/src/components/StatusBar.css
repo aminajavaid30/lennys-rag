@@ -1,0 +1,57 @@
+.status-bar {
+  padding: 12px 24px;
+  text-align: center;
+  font-size: 14px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.status-bar.ready {
+  background-color: #f1f8f4;
+  color: #2e7d32;
+}
+
+.status-bar.warning {
+  background-color: #fff3e0;
+  color: #e65100;
+}
+
+.status-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.indicator-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  animation: pulse 2s infinite;
+}
+
+.indicator-dot.ready {
+  background-color: #4caf50;
+}
+
+.indicator-dot.warning {
+  background-color: #ff9800;
+}
+
+.status-text {
+  font-weight: 500;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
