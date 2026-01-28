@@ -357,4 +357,8 @@ To improve the pipeline:
 
 ---
 
+## Credits
+
+[Lenny's Podcast Transcripts Archive](https://www.dropbox.com/scl/fo/yxi4s2w998p1gvtpu4193/AMdNPR8AOw0lMklwtnC0TrQ?rlkey=j06x0nipoti519e0xgm23zsn9&e=2&st=si8tbe77&dl=0) [public]
+
 **Built with Python • LLM: configurable (default: gpt-4o-mini) • Stored in Supabase**
