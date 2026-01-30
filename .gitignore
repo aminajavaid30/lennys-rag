@@ -3,6 +3,7 @@
 !README.md
 !SUPABASE_SETUP.md
 !ARCHITECTURE.md
+!DOCKER.md
 
 # Ignore Python cache files
 __pycache__/
